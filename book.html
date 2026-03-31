@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auxa Apex | Book</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-wrap" href="/index.html" aria-label="Auxa Apex home">
+        <img class="brand-mark" src="/logo.svg" alt="Auxa Apex logo">
+        <span class="brand-copy">
+          <strong>Auxa Apex</strong>
+          <span>Accessible. Unified. Xperiential Assistance.</span>
+        </span>
+      </a>
+      <button class="menu-toggle" type="button" onclick="toggleMenu()" aria-controls="primaryNav">Menu</button>
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+        <ul>
+          <li><a href="/index.html" >Home</a></li>
+          <li><a href="/services.html" >Services</a></li>
+          <li><a href="/contact.html" >Contact</a></li>
+          <li><a href="/book.html" aria-current="page">Book</a></li>
+          <li><a href="/register.html" >New Clients</a></li>
+          <li><a href="/login.html" >Sign In</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <section class="page-banner">
+    <div class="section-inner">
+      <h1>Book an appointment</h1>
+      <p>Request training or consultation time. Appointment requests are reviewed and approved from the admin dashboard.</p>
+    </div>
+  </section>
+  <main id="mainContent">
+    
+<section class="section">
+  <div class="section-inner grid-2">
+    <section class="card">
+      <h2>Request an appointment</h2>
+      <p>You must be signed in before booking. Appointment requests appear in your dashboard and wait for admin approval.</p>
+      <p class="help-text">If you are not signed in yet, create an account first.</p>
+      <div class="button-row">
+        <a class="button secondary" href="/register.html">Create Account</a>
+        <a class="button secondary" href="/login.html">Sign In</a>
+      </div>
+    </section>
+    <section class="card">
+      <div id="bookingMessage" class="notice hidden" role="status" aria-live="polite"></div>
+      <form id="bookingForm">
+        <div><label for="appointmentType">Appointment type</label><select id="appointmentType" name="appointmentType" required><option value="">Select one</option><option>Initial Consultation</option><option>JAWS Training</option><option>NVDA Training</option><option>VoiceOver Training</option><option>Microsoft Office Accessibility</option><option>Braille Display Support</option><option>Accessibility Consulting</option></select></div>
+        <div><label for="date">Preferred date</label><input id="date" name="date" type="date" required></div>
+        <div><label for="time">Preferred time</label><input id="time" name="time" type="time" required></div>
+        <div><label for="notes">Notes</label><textarea id="notes" name="notes"></textarea></div>
+        <button type="submit">Submit Request</button>
+      </form>
+    </section>
+  </div>
+</section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <section>
+        <h2>Auxa Apex</h2>
+        <p>Professional one-on-one assistive technology training and accessibility consulting for blind and low-vision users.</p>
+        <p><strong>Email:</strong> <a href="mailto:pete@auxaapex.com">pete@auxaapex.com</a><br>
+        <strong>Phone:</strong> <a href="tel:9032440992">903-244-0992</a></p>
+      </section>
+      <section>
+        <h3>Quick Links</h3>
+        <p><a href="/services.html">Services</a><br>
+        <a href="/book.html">Book an Appointment</a><br>
+        <a href="/contact.html">Contact Me</a></p>
+      </section>
+      <section>
+        <h3>Client Access</h3>
+        <p><a href="/login.html">Client Sign In</a><br>
+        <a href="/register.html">Create Account</a><br>
+        <a href="/admin.html">Admin Dashboard</a></p>
+      </section>
+    </div>
+    <div class="footer-inner" style="padding-top:0;">
+      <p style="grid-column:1/-1;">&copy; <span id="yearStamp"></span> Auxa Apex. Built for accessibility-first navigation with screen readers and keyboard users in mind.</p>
+    </div>
+  </footer>
+  <script src="/app.js"></script>
+  
+</body>
+</html>
